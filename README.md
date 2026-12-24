@@ -12,7 +12,6 @@ I’m exploring several engineering directions—software development, ML engine
 |---|---|
 | [Nimbora](https://github.com/harshit2k9/Nimbora) | Air-quality forecasting research pipeline with multi-horizon modelling, chronological and geographic evaluation, anomaly analysis and a Streamlit application. |
 | [LightEngine AI](https://github.com/harshit2k9/LightEngine-AI) | From-scratch NumPy image-classification pipeline with feature engineering, an MLP, backpropagation and numerical gradient checks. Benchmarks are scoped to a synthetic shape dataset. |
-| [Fundmf](https://github.com/harshit2k9/fundmf) | Flutter and Firebase mutual-fund portfolio tracker with CAMS statement ingestion, transaction processing and NAV-based valuation. |
 | [Doc-Vault](https://github.com/harshit2k9/Doc-Vault) | Document-management prototype exploring role-based workflows, version history, evidence records and auditability across web and Android clients. |
 | [Padhora](https://github.com/harshit2k9/Padhora) | Flutter study planner with scheduling, reminders, group collaboration and student resources. |
 | [Tic-Tac-Toe AI Engine](https://github.com/harshit2k9/Tic-Tac-Toe-AI-Engine) | Browser game using the minimax algorithm for deterministic decision-making. |
