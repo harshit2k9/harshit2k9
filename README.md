@@ -1,61 +1,53 @@
 # Harshit Kumar
 
-### Mathematics & Computing Undergraduate @ Delhi Technological University
+**Mathematics & Computing undergraduate at Delhi Technological University**  
+**Software Engineering · Machine Learning · Full-Stack Development · Quantitative Research**
 
-**Software Engineering | Machine Learning | Quantitative Research**
+I build software products and technical experiments across data, backend systems, web interfaces and mobile applications. I’m interested in understanding problems from first principles, implementing reliable solutions and evaluating them with clear assumptions and reproducible results.
 
-I am a Mathematics & Computing undergraduate at DTU interested in the intersection of mathematics, computation and intelligent systems.
+## Focus areas
 
-I enjoy understanding problems from first principles, developing algorithms, building software products and exploring how mathematical ideas translate into practical systems.
+- **Software engineering:** data structures and algorithms, API design, backend services, testing and maintainable architecture.
+- **Machine learning:** feature engineering, model implementation, evaluation methodology and deployment.
+- **Full-stack development:** responsive interfaces, server-side applications, databases and cloud integrations.
+- **Quantitative research:** linear algebra, probability, statistics, optimization and computational problem-solving.
 
-### What I Explore
+These are areas of study and active development—not claims of professional mastery.
 
-- **Software Engineering:** Data Structures & Algorithms, problem-solving, backend systems and software architecture.
-- **Machine Learning:** Mathematical foundations, model implementation, optimization and deployment.
-- **Full-Stack Development:** Building end-to-end applications, APIs, databases and user-facing products.
-- **Quantitative Research:** Linear algebra, probability, statistics, optimization and computational approaches to mathematical problems.
+## Selected projects
 
-### Featured Projects
-
-| Project | Overview |
+| Project | Engineering focus |
 |---|---|
-| [LightEngine AI](https://github.com/harshit2k9/LightEngine-AI) | ML implementation featuring custom feature extraction, an MLP and optimization techniques. |
-| PadhoRa | Student productivity and campus collaboration platform. |
-| Nimbora | Air-quality forecasting across Indian monitoring stations. |
-| Smriti | Healthcare-focused application project. |
+| [Nimbora](https://github.com/harshit2k9/Nimbora) | Air-quality forecasting pipeline, time-aware evaluation, model comparison and a Streamlit application. |
+| [LightEngine AI](https://github.com/harshit2k9/LightEngine-AI) | NumPy-based image-classification pipeline; reported benchmark results are scoped to a synthetic shape dataset. |
+| [Doc-Vault](https://github.com/harshit2k9/Doc-Vault) | Legal-document workflow prototype with a web client, API and Supabase integration. |
+| [FundMF](https://github.com/harshit2k9/fundmf) | Mutual-fund portfolio tracking and statement-processing application. |
+| [Padhora](https://github.com/harshit2k9/Padhora) | Flutter study planner with scheduling, reminders and collaborative student features. |
+| [Campus-Eco](https://github.com/harshit2k9/Campus-Eco) | Campus energy and carbon-audit prototype with dashboard and ingestion components. |
 
-### Technical Interests
+See the [portfolio website](https://harshit2k9.github.io/) for the broader project catalogue, including private projects clearly labelled as such.
 
-**Programming:** Python, C++
+## Technical toolkit
 
-**Machine Learning:** NumPy, neural networks, feature engineering, model optimization
+**Languages:** Python, C++, JavaScript, TypeScript, Dart  
+**Web & backend:** React, Node.js, Express, Flask, FastAPI, HTML, CSS  
+**ML & data:** NumPy, scikit-learn, XGBoost, data processing and model evaluation  
+**Mobile & cloud:** Flutter, Firebase, Supabase, PostgreSQL  
+**Engineering tools:** Git, GitHub Actions, Docker, Linux
 
-**Backend:** Flask, REST APIs
+## Current learning
 
-**Software Development:** Algorithms, data structures, application architecture, databases
-
-**Mathematics:** Linear Algebra, Calculus, Probability, Statistics, Optimization
-
-*This section represents areas of study and technical interests, not a claim of professional mastery.*
-
-### Achievements
-
-- Top 10 Finalists — VihaanX 10.0, among 1200+ participating teams.
-- 6th Place — CodeQuest 2.0, among 600+ participating teams.
-- Supervised Machine Learning: Regression and Classification — DeepLearning.AI.
-
-### Currently Learning
-
-- Advanced Data Structures & Algorithms in C++.
-- Competitive Programming.
-- Machine Learning foundations and mathematical intuition.
+- Competitive programming and algorithmic problem-solving in C++.
+- Mathematical foundations and practical machine learning.
+- Building and testing maintainable full-stack applications.
 - Statistical methods and quantitative problem-solving.
-- Building reliable, maintainable software systems.
 
-### Connect
+## Connect
 
-- [LinkedIn](https://linkedin.com/in/harshit-hustle-code)
+- [Portfolio](https://harshit2k9.github.io/)
+- [LinkedIn](https://www.linkedin.com/in/harshit-hustle-code/)
 - [GitHub](https://github.com/harshit2k9)
+- [Email](mailto:harshit2k9@gmail.com)
 
 ---
 
