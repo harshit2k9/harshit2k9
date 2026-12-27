@@ -1,37 +1,36 @@
 # Harshit Kumar
 
-**B.Tech Mathematics & Computing · Delhi Technological University**
+**Mathematics & Computing undergraduate · Delhi Technological University**
 
-I build software across **machine learning, full-stack engineering and data-driven applications**. My approach is grounded in mathematical thinking, practical implementation, careful evaluation and clear technical documentation.
+I build software and explore the intersection of **software engineering, machine learning and quantitative computing**. I enjoy turning mathematical ideas into practical systems, evaluating them carefully and documenting the engineering decisions behind them.
 
-I’m exploring several engineering directions—software development, ML engineering, full-stack systems and quantitative computing—while strengthening the fundamentals behind them.
+## Featured projects
 
-## Selected work
-
-| Project | What it demonstrates |
+| Project | Focus |
 |---|---|
-| [Nimbora](https://github.com/harshit2k9/Nimbora) | Air-quality forecasting research pipeline with multi-horizon modelling, chronological and geographic evaluation, anomaly analysis and a Streamlit application. |
-| [LightEngine AI](https://github.com/harshit2k9/LightEngine-AI) | From-scratch NumPy image-classification pipeline with feature engineering, an MLP, backpropagation and numerical gradient checks. Benchmarks are scoped to a synthetic shape dataset. |
-| [Doc-Vault](https://github.com/harshit2k9/Doc-Vault) | Document-management prototype exploring role-based workflows, version history, evidence records and auditability across web and Android clients. |
-| [Padhora](https://github.com/harshit2k9/Padhora) | Flutter study planner with scheduling, reminders, group collaboration and student resources. |
-| [Tic-Tac-Toe AI Engine](https://github.com/harshit2k9/Tic-Tac-Toe-AI-Engine) | Browser game using the minimax algorithm for deterministic decision-making. |
+| [Nimbora](https://github.com/harshit2k9/Nimbora) | Air-quality forecasting and anomaly analysis across Indian monitoring stations, with multi-horizon evaluation and a Streamlit application. |
+| [Chatoid](https://github.com/harshit2k9/Chatoid) | Real-time messaging application built with Cloudflare Workers, D1, Durable Objects and a progressive web frontend. |
+| [LightEngine-AI](https://github.com/harshit2k9/LightEngine-AI) | NumPy-based image-classification pipeline with a from-scratch MLP, backpropagation and numerical gradient checks. |
+| [Doc-Vault](https://github.com/harshit2k9/Doc-Vault) | Document-management prototype exploring role-based access, versioning, evidence workflows and auditability. |
+| [Monty-Hall-Probability-Lab](https://github.com/harshit2k9/Monty-Hall-Probability-Lab) | Reproducible computational study of conditional probability, simulation and host-policy assumptions. |
+| [Padhora](https://github.com/harshit2k9/Padhora) | Flutter study-planning and collaboration application. |
+| [Tic-Tac-Toe-AI](https://github.com/harshit2k9/Tic-Tac-Toe-AI) | Browser game featuring Minimax-based decision-making and multiple difficulty levels. |
 
-More projects and technical experiments are collected on my **[portfolio website](https://harshit2k9.github.io/)**.
+Explore more work on my **[portfolio website](https://harshit2k9.github.io/)**.
 
-## Technical toolkit
+## Technical areas
 
 - **Languages:** Python, C++, JavaScript, TypeScript, Dart
-- **Web & backend:** React, Node.js, Express, Flask, FastAPI, HTML, CSS
-- **ML & data:** NumPy, scikit-learn, XGBoost, feature engineering, model evaluation
-- **Mobile & databases:** Flutter, Firebase, Supabase, PostgreSQL
-- **Engineering:** Git, GitHub, GitHub Actions, testing and technical documentation
+- **Software & web:** React, Node.js, Express, Flask, FastAPI, HTML, CSS
+- **ML & data:** NumPy, scikit-learn, XGBoost, feature engineering and model evaluation
+- **Mobile & platforms:** Flutter, Firebase, Supabase, Cloudflare
+- **Engineering practices:** Git, GitHub Actions, testing, API design and technical documentation
 
-## Current learning
+## Currently developing
 
 - Data structures, algorithms and competitive programming in C++.
-- Mathematical foundations and practical machine learning.
-- Reliable backend design, application security and software testing.
-- Probability, statistics and quantitative problem-solving.
+- Mathematical foundations, probability and practical machine learning.
+- Reliable backend systems, application security and software testing.
 
 ## Connect
 
